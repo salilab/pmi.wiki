@@ -32,5 +32,5 @@ Examples on using representation.py
 ```
 
 Frequently Asked Questions
-__________________________
+==========================
 
