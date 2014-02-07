@@ -71,3 +71,12 @@ MonteCarlo.get_draw_from_distribution_movers(self,particles,restraint):
             mvs.append(restraint.get_draw_from_distribution_mover(particle))
         return mvs
 ```
+
+
+**If I want to add some output, is it enough to just add a line in
+get_output() ?**
+
+Yes, output is a simply a dictionary. Create your personalized keys:
+```
+output["MyKey"]=str(myvalue)
+```
