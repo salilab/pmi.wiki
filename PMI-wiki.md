@@ -34,3 +34,40 @@ Examples on using representation.py
 Frequently Asked Questions
 ==========================
 
+**what is get_particles_to_sample() ?**
+
+it is a dictionary, containing as a key the type of particle ("Nuisance","Floppy",RigidBody", etc.)
+and as value a tuple that has the list of particles and the displacements values (gammaxtrans) used to construct a MonteCarloMover.
+This method is called by IMP.pmi.MonteCarlo to construct the serial mover, which is a list of 
+moves that must be perfomed at each Monte Carlo step. When Monte Carlo is constructed, it queries
+to the passed sampled_objects whether they have any particle to sample. The key is used to 
+understand what mover MonteCarlo must construct (RigidBodyMover, BallMover, XYMover, NormalMover, etc.).
+
+**how can I implement a new mover?**
+
+```
+SAXS.get_particles_to_sample():
+        ps["Rigid_Bodies_SimplifiedModel"]=(self.rigid_bodies,self.maxtrans_rb,self.maxrot_rb)
+        ps["Nuisances_1"]=([self.nuisance1],self.nuisance1_standard_deviation)
+        ps["Nuisances_2"]=([self.nuisance2],self.nuisance2_standard_deviation)
+        .....
+        ps["DrawFromDistribution_particle_1"]=([self.draw_from_distribution_particle1],self.SAXS_restraint (????) )
+        ps["DrawFromDistribution_particle_2"]=([self.draw_from_distribution_particle2],self.SAXS_restraint (????) )
+        .....
+        return ps
+
+MonteCarlo.__init__():
+        .....
+                if "DrawFromDistribution" in k:
+                    mvs=self.get_draw_from_distribution_movers(pts[k][0],pts[k][1])
+                    for mv in mvs: mv.set_name(k)
+                    self.mvs+=mvs
+
+.....
+
+MonteCarlo.get_draw_from_distribution_movers(self,particles,restraint):
+        mvs=[]
+        for particle in particles:
+            mvs.append(restraint.get_draw_from_distribution_mover(particle))
+        return mvs
+```
