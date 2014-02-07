@@ -81,7 +81,7 @@ output["MyKey"]=str(myvalue)
 
 **the ReplicaExchange swap ratios are looking too high**
 ```
-imp-process-output -f stat.0.out -s ReplicaExchange_SwapSuccessRatio
+pmi/pyext/src/process-output -f stat.0.out -s ReplicaExchange_SwapSuccessRatio
 # ReplicaExchange_SwapSuccessRatio
 >        0.85393258427
 >       0.844444444444
