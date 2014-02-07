@@ -1,5 +1,8 @@
+Tutorials
+=========
 See a  [tutorial](http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/rnapolii/crosslink/tutorial.ipynb?create=1) (still in construction) 
-
+Script Snippets
+===============
 Examples on using representation.py
 
 ```
