@@ -42,7 +42,7 @@ get into the imp source directory
 type
 
 ```
-git reset #hashcode --hard
+git reset hashcode --hard
 .git/hooks/post-checkout 
 ```
 
