@@ -49,29 +49,24 @@ understand what mover MonteCarlo must construct (RigidBodyMover, BallMover, XYMo
 **how can I implement a new mover?**
 
 ```
-SAXS.get_particles_to_sample():
-        ps["Rigid_Bodies_SimplifiedModel"]=(self.rigid_bodies,self.maxtrans_rb,self.maxrot_rb)
-        ps["Nuisances_1"]=([self.nuisance1],self.nuisance1_standard_deviation)
-        ps["Nuisances_2"]=([self.nuisance2],self.nuisance2_standard_deviation)
-        .....
-        ps["DrawFromDistribution_particle_1"]=([self.draw_from_distribution_particle1],self.SAXS_restraint (????) )
-        ps["DrawFromDistribution_particle_2"]=([self.draw_from_distribution_particle2],self.SAXS_restraint (????) )
+YourClass.get_particles_to_sample():
+        ps["YourMover_YourClass"]=(self.your_particles,self.your_mover_parameter_1,self.your_mover_parameter_2)
         .....
         return ps
 
 MonteCarlo.__init__():
         .....
-                if "DrawFromDistribution" in k:
-                    mvs=self.get_draw_from_distribution_movers(pts[k][0],pts[k][1])
+                if "YourMover" in k:
+                    mvs=self.get_your_movers(pts[k][0],pts[k][1],pts[k][2])
                     for mv in mvs: mv.set_name(k)
                     self.mvs+=mvs
 
 .....
 
-MonteCarlo.get_draw_from_distribution_movers(self,particles,restraint):
+MonteCarlo.get_your_movers(self,particles,parameter1,parameter2):
         mvs=[]
         for particle in particles:
-            mvs.append(restraint.get_draw_from_distribution_mover(particle))
+            mvs.append(YourMover(particle,parameter1,parameter2))
         return mvs
 ```
 
