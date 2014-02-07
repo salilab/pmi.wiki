@@ -36,6 +36,15 @@ Examples on using representation.py
 
 Frequently Asked Questions
 ==========================
+**how to revert to a IMP version that works and compiles?**
+get into the imp source directory
+type
+
+```
+git reset #hashcode --hard
+.git/hooks/post-checkout 
+```
+
 
 **what is get_particles_to_sample() ?**
 
