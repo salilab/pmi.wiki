@@ -30,3 +30,7 @@ Examples on using representation.py
 
     self.set_super_rigid_bodies(["prot1"])
 ```
+
+Frequently Asked Questions
+__________________________
+
