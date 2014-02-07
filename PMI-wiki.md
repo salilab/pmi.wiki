@@ -80,3 +80,29 @@ Yes, output is a simply a dictionary. Create your personalized keys:
 ```
 output["MyKey"]=str(myvalue)
 ```
+
+**the ReplicaExchange swap ratios are looking too high**
+```
+imp-process-output -f stat.out -s ReplicaExchange_SwapSuccessRatio
+# ReplicaExchange_SwapSuccessRatio
+>        0.85393258427
+>       0.844444444444
+>       0.838095238095
+>       0.830188679245
+>       0.820143884892
+>       0.814285714286
+>       0.811188811189
+>       0.805555555556
+>        0.78527607362
+>       0.780487804878
+```
+
+It looks like the highest temperature wants to be higher. Trial and error
+until you get something between 0.40 and 0.60.
+Look at every replica also (not only one). Another important thing is whether
+all replicas sample both the lowest temperature and the highest one.
+Cehck for these keywords using `pmi/pyext/src/process_output.py`:
+```
+ReplicaExchange_MinTempFrequency
+ReplicaExchange_MaxTempFrequency
+```
