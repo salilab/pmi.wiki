@@ -153,7 +153,7 @@ module load sali-libraries
 export IMP=##IMP_SETUP_ENVIRONMENT##
 
 # run the job
-mpirun -np $NSLOTS $IMP python #IMP_SCRIPT#
+mpirun -np $NSLOTS $IMP python ##IMP_SCRIPT##
 
 ```
 
