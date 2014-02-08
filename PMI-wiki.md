@@ -114,3 +114,46 @@ Cehck for these keywords using `pmi/pyext/src/process_output.py`:
 ReplicaExchange_MinTempFrequency
 ReplicaExchange_MaxTempFrequency
 ```
+
+**Compile and run IMP using MPI on the ucsf qb3 cluster**
+
+This is what I do. On int64a:
+```
+module load openmpi-1.6-nodlopen
+```
+then compile using
+```
+cmake28 ../imp -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_BUILD_TYPE=Release -DIMP_MAX_CHECKS=NONE -DIMP_MAX_LOG=SILENT -G Ninja
+ninja -j 8 -k 1000
+```
+to submit the job I use:
+```
+#!/bin/sh
+#$ -S /bin/sh
+#$ -N ##JOB_NAME##
+#$ -o ##OUTPUT_FILE_PATH##
+#$ -e ##ERROR_FILE_PATH##
+#$ -r n
+#$ -j n
+#$ -l netapp=1G
+#$ -l h_rt=168:00:00
+#$ -l mem_free=2G
+#$ -q lab.q
+#$ -pe ompi ##NUMBER_OF_PARALLEL_PROCESS##
+#$ -l arch=linux-x64
+#$ -l xx5650=true
+#$ -R yes
+#$ -V
+#$ -cwd
+
+# load MPI modules
+module load openmpi-1.6-nodlopen
+module load sali-libraries
+
+export IMP=##IMP_SETUP_ENVIRONMENT##
+
+# run the job
+mpirun -np $NSLOTS $IMP python #IMP_SCRIPT#
+
+```
+
