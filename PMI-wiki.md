@@ -126,7 +126,7 @@ then compile using
 cmake28 ../imp -DCMAKE_CXX_COMPILER=mpicxx -DCMAKE_BUILD_TYPE=Release -DIMP_MAX_CHECKS=NONE -DIMP_MAX_LOG=SILENT -G Ninja
 ninja -j 8 -k 1000
 ```
-to submit the job I use:
+to submit the job I use the following. (NOTE: if you have problems, e.g. with the job not being able to find local files, try using #$ -pe ompi_onehost #NUM_PROCS instead of ompi. This will run entirely on one machine.)
 ```
 #!/bin/sh
 #$ -S /bin/sh
