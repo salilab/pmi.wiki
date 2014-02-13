@@ -1,6 +1,7 @@
 Tutorials
 =========
-See a  [tutorial](http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/rnapolii/crosslink/tutorial.ipynb?create=1) (still in construction) 
+Representation, scoring, analysis  [tutorial](http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/rnapolii/crosslink/tutorial.ipynb?create=1) (still in construction) 
+Analyze replica exchange results [tutorial] (http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/analysis/replica_exchange_analysis.ipynb?create=1) (still in construction) 
 Script Snippets
 ===============
 Examples on using representation.py
@@ -156,4 +157,3 @@ export IMP=##IMP_SETUP_ENVIRONMENT##
 mpirun -np $NSLOTS $IMP python ##IMP_SCRIPT##
 
 ```
-
