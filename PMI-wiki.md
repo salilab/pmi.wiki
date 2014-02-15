@@ -49,14 +49,14 @@ git reset hashcode --hard
 ```
 **how can I print the radii of selected residues at a given resolution?**
 
-# After you've generated the topology/representation
-# Define your list of residues that you want to get the radius from:
+After you've generated the topology/representation
+Define your list of residues that you want to get the radius from:
 ```
 list_of_residues=[(residue_index_1,component_name),(residue_index_2,component_name), .... ]
 ```
-# example: 
-```
-list_of_residues=[(1,"Rpb1"),(2,"Rpb2")]
+example: `list_of_residues=[(1,"Rpb1"),(2,"Rpb2")]`
+
+
 
 for res in list_of_residues:
     particles=IMP.pmi.tools.select(r,resolution=your_queried_resolution,name=res[1],residue=res[0])
