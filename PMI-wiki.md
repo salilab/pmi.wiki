@@ -38,7 +38,7 @@ Examples on using representation.py
 
 Frequently Asked Questions
 ==========================
-**how to revert to a IMP version that works and compiles?**
+***how to revert to a IMP version that works and compiles?***
 
 get into the imp source directory
 type
