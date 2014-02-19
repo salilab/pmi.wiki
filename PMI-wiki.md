@@ -76,12 +76,12 @@ moves that must be perfomed at each Monte Carlo step. When Monte Carlo is constr
 to the passed sampled_objects whether they have any particle to sample. The key is used to 
 understand what mover MonteCarlo must construct (RigidBodyMover, BallMover, XYMover, NormalMover, etc.).
 
-**who can I calculate the rmsd with respect to an initial structure, before it is randomized?**
+**hon can I calculate the rmsd with respect to an initial structure, before it is randomized?**
 
 Before you "shuffle" the coordinates, type:
-
+```
 simo.set_current_coordinates_as_reference_for_rmsd()
-
+```
 That will store the current coordinates, and will use it to calculate the rmsd.
 The rmsd calculation will be performed automatically, everytime the stat file is written.
 
