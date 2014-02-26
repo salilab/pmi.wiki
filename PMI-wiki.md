@@ -4,6 +4,8 @@ Representation, scoring, analysis  [tutorial](http://nbviewer.ipython.org/github
 
 Analyse replica exchange results [tutorial] (http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/analysis/replica_exchange_analysis.ipynb?create=1) (still in construction) 
 Script Snippets
+
+Clustering analysis [tutorial] (http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/analysis/clustering_analysis.ipynb?create=1)
 ===============
 Examples on using representation.py
 
