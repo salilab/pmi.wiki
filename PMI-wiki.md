@@ -6,6 +6,9 @@ Analyse replica exchange results [tutorial] (http://nbviewer.ipython.org/github/
 
 Clustering analysis [tutorial] (http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/analysis/clustering_analysis.ipynb?create=1)
 
+Sampling exhaustiveness analysis [example] (http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/analysis/sampling%20exhaustiveness%20analysis.ipynb?create=1)
+
+
 Analyse crosslinks [example] 
 (http://nbviewer.ipython.org/github/salilab/pmi/blob/master/examples/analysis/analyse_crosslink_from_a_cluster.ipynb?create=1)
 
