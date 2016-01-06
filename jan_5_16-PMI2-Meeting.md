@@ -60,25 +60,34 @@ These items are necessary for full implementation of PMI2
 
 #### Topology Representations
 Currently ATOM and BEADS are the only supported representation types.  Extend this to:
-* Gaussians (mandatory)
-* Ideal Helix (less mandatory, but should be easy)
+* Gaussians (mandatory) `Assigned:  `
+* Ideal Helix (less mandatory, but should be straightforward) `Assigned: Daniel`
 
 #### Input/Output
-We need to develop a method to restore a session from a set of files.  An RMF file contains insufficient information to restart a session.  A specific limitation is that nuisance particles are not included, thus it is impossible to calculate the correct score from just the RMF.  The SPB project utilizes a second RMF file.  
+We need to develop a method to restore a session from a set of files.  An RMF file contains insufficient information to restart a session.  A specific limitation is that nuisance particles are not included, thus it is impossible to calculate the correct score from just the RMF.  The SPB project utilizes a second RMF file. 
+`Assigned: Daniel`
 
 #### Restraints
 Include support for PMI restraints.   All restraints should be initialized with an IMP Hierarchy (or list of hierarchies, or list of PMI topology objects), but be backwards-compatible with Representation class.
-* **Base Class** - Implement a PMI Restraint base class for general output, get_degrees_of_freedom(), ...?  Allows allow for future development.
-* **Connectivity**
-* **Excluded Volume** (add support for densities...faster) 
-* **EM Density** 
-* **Cross-linking** - There are many forms of XL data.  All flavors of the XL restraint should have as input a standardized internal format (Riccardo's CrossLinkDataBase?) that users must convert their data to.  Probably should create a CrossLinkRestraint base class (inherits from PMI Restraint)
+* **Base Class** - Implement a PMI Restraint base class to include: general output, get_degrees_of_freedom(), ... `Assigned:  `
+* **Connectivity** `Assigned:  `
+* **Excluded Volume** `Assigned: Daniel`
+* **EM Density** `Assigned:  `
+* **Cross-linking** - There are many forms of XL data.  All flavors of the XL restraint should have as input a standardized internal format (Riccardo's CrossLinkDataBase?) that users must convert their data to.  Probably should create a CrossLinkRestraint base class (inherits from PMI Restraint) `Assigned: Daniel`
+
+>Restraint Subgroup: Daniel, Riccardo, Charles
 
 #### Movers in DOF
 As explained above, determine some mechanism for adding nuisance particles from restraints into the DOF class.  Either pass the DOF object to the restraint, or sth like dof.add_nuisance_from_restraint(restraint).
+`Assigned:  `
 
 #### Support for dynamically updated resolution
-So we do not have to rewrite this later on, we would like to ensure support for the dynamic resolution method being developed by Shruthi's.  The Representation decorator is two values: (RepresentationType type, double resolution).  Perhaps we need to create a PMI Representation base class (jeez...that'll get confusing) to handle this.  
+So we do not have to rewrite this later on, we would like to ensure support for the dynamic resolution method being developed by Shruthi's.  The Representation decorator is two values: (RepresentationType type, double resolution).  Perhaps we need to create a PMI Representation base class (jeez...that'll get confusing) to handle this. 
+`Assigned:  `
+
+#### Sample systems
+More sample systems are better.
+* DNAPKcs - XL, EM, Ideal Helix, Nonlinear densities -  `Assigned: Daniel`
 
 ---
 
@@ -86,6 +95,8 @@ So we do not have to rewrite this later on, we would like to ensure support for 
 
 #### Non-(sequence)-linear volumetric/density selections
 For example, in a helix-loop-helix motif, one may want to group the two adjacent helices as a single volume/bead and the loop as a different one.  Ideally, an automated method that optimizes the spatial subdivisions would be useful.
+`Assigned:  `
 
 #### Simple macro for building topology/DOF
 Implement a macro (like IMP.pmi.macros.BuildModel) for the basic user that take a set of input text files (topology file that contains components/resolutions/structure, DOF file for setting rigid bodies, etc...).  Returns an IMP hierarchy and DOF.
+`Assigned:  `
