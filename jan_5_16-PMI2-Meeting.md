@@ -75,7 +75,6 @@ Include support for PMI restraints.   All restraints should be initialized with 
 * **EM Density** `Assigned:  `
 * **Cross-linking** - There are many forms of XL data.  All flavors of the XL restraint should have as input a standardized internal format (Riccardo's CrossLinkDataBase?) that users must convert their data to.  Probably should create a CrossLinkRestraint base class (inherits from PMI Restraint) `Assigned: Daniel`
 
->Restraint Subgroup: Daniel, Riccardo, Charles
 
 #### Movers in DOF
 As explained above, determine some mechanism for adding nuisance particles from restraints into the DOF class.  Either pass the DOF object to the restraint, or sth like dof.add_nuisance_from_restraint(restraint).
