@@ -3,7 +3,7 @@
 
 _Attendance: Charles, Shruthi, Ilan, Seth, Riccardo(s), Daniel(s)_
 
-**Related Files:**  Charles' powerpoint slides
+**Related Files:**  Charles' keynote slides
 
 **Goals**
 * Quick outline of PMI2 and functionality (get everyone back on track)
@@ -60,7 +60,7 @@ These items are necessary for full implementation of PMI2
 
 #### Topology Representations
 Currently ATOM and BEADS are the only supported representation types.  Extend this to:
-* Gaussians (mandatory) `Assigned:  `
+* Gaussians (mandatory) `Assigned: Charles`
 * Ideal Helix (less mandatory, but should be straightforward) `Assigned: Daniel`
 
 #### Input/Output
@@ -70,9 +70,9 @@ We need to develop a method to restore a session from a set of files.  An RMF fi
 #### Restraints
 Include support for PMI restraints.   All restraints should be initialized with an IMP Hierarchy (or list of hierarchies, or list of PMI topology objects), but be backwards-compatible with Representation class.
 * **Base Class** - Implement a PMI Restraint base class to include: general output, get_degrees_of_freedom(), ... `Assigned:  `
-* **Connectivity** `Assigned:  `
+* **Connectivity** `Assigned:  Charles/Riccardo`
 * **Excluded Volume** `Assigned: Daniel`
-* **EM Density** `Assigned:  `
+* **EM Density** `Assigned:  Charles`
 * **Cross-linking** - There are many forms of XL data.  All flavors of the XL restraint should have as input a standardized internal format (Riccardo's CrossLinkDataBase?) that users must convert their data to.  Probably should create a CrossLinkRestraint base class (inherits from PMI Restraint) `Assigned: Daniel`
 
 
@@ -94,8 +94,8 @@ More sample systems are better.
 
 #### Non-(sequence)-linear volumetric/density selections
 For example, in a helix-loop-helix motif, one may want to group the two adjacent helices as a single volume/bead and the loop as a different one.  Ideally, an automated method that optimizes the spatial subdivisions would be useful.
-`Assigned:  `
+`Assigned:  Charles`
 
 #### Simple macro for building topology/DOF
-Implement a macro (like IMP.pmi.macros.BuildModel) for the basic user that take a set of input text files (topology file that contains components/resolutions/structure, DOF file for setting rigid bodies, etc...).  Returns an IMP hierarchy and DOF.
-`Assigned:  `
+Implement a macro (IMP.pmi.macros.BuildModel) for the basic user that take a set of input text files (topology file that contains components/resolutions/structure, DOF file for setting rigid bodies, etc...).  Returns an IMP hierarchy and DOF.
+`Assigned: `
