@@ -99,3 +99,6 @@ For example, in a helix-loop-helix motif, one may want to group the two adjacent
 #### Simple macro for building topology/DOF
 Implement a macro (IMP.pmi.macros.BuildModel) for the basic user that take a set of input text files (topology file that contains components/resolutions/structure, DOF file for setting rigid bodies, etc...).  Returns an IMP hierarchy and DOF.
 `Assigned: `
+
+#### Shouldn't require fasta file when you set up the structure (get from PDB, fill in poly-A)
+`Assigned: Charles`
