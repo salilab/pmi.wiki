@@ -81,7 +81,7 @@ As explained above, determine some mechanism for adding nuisance particles from 
 `Assigned:  `
 
 #### Support for dynamically updated resolution
-So we do not have to rewrite this later on, we would like to ensure support for the dynamic resolution method being developed by Shruthi's.  The Representation decorator is two values: (RepresentationType type, double resolution).  Perhaps we need to create a PMI Representation base class (jeez...that'll get confusing) to handle this. 
+We would like to ensure support for the dynamic resolution method being developed by Shruthi.  The IMP.atom.Representation decorator contains two values: (RepresentationType type, double resolution).  Perhaps we need to create a PMI Representation base class (jeez...that'll get confusing) to handle this. 
 `Assigned:  `
 
 #### Sample systems
