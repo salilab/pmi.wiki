@@ -9,20 +9,22 @@ Tasks:
 - [x] Support for `IMP.atom.DENSITIES`
 - [x] Macro to create PMI2 System: `macros.BuildSystem()`
 - [x] PDB and RMF writing
+- [ ] Resume from RMF files - perhaps even setup PMI objects from them
 - [ ] Incorporate coloring system for RMFs
 - [ ] Make restraints compatible with PMI2. 
  - [ ] Basic
  - [x] Crosslinking
  - [X] EM
  - [x] Stereochemistry
-  - [x] Connectivity
-  - [x] Excluded volume
-  - [x] Elastic nets
-  - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
+   - [x] Connectivity
+   - [x] Excluded volume
+   - [x] Elastic nets
+   - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
 - [ ] Support full analysis pipeline with `AnalysisReplicaExchange0`
  - [x] Clustering
  - [ ] Precision/Accuracy
  - [ ] Model densities
+ - [ ] XLTable and other plotting
 - [ ] Reorganization
  - [ ] Create `Restraint` base class
  - [ ] Move `DegreesOfFreedom` to `IMP.pmi.topology` module
