@@ -7,6 +7,7 @@ Motivation for PMI2:
 Tasks:
 - [x] System setup with `Topology`, `DegreesOfFreedom`
 - [x] Support for `IMP.atom.DENSITIES`
+- [ ] Support for ideal helices
 - [x] Macro to create PMI2 System: `macros.BuildSystem()`
 - [x] PDB and RMF writing
 - [x] Replica exchange
