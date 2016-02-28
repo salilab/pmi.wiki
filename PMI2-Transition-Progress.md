@@ -28,15 +28,17 @@ Tasks:
  - [ ] Precision/Accuracy
  - [ ] Model densities
  - [ ] XLTable and other plotting
-- [ ] Reorganization
- - [ ] Create `Restraint` base class
- - [ ] Move `DegreesOfFreedom` to `IMP.pmi.topology` module
- - [ ] Remove `macros` and incorporate them into individual modules. `BuildSystem` into `IMP.pmi.topology`, `ReplicaExchange` into `IMP.pmi.Samplers`, `output` into `IMP.pmi.io`
+`ReplicaExchange` into `IMP.pmi.Samplers`, `output` into `IMP.pmi.io`
 - [ ] Examples
  - [x] multiscale
  - [x] atomistic 
  - [x] crosslink ambiguity
+ - [ ] automatic model building with BuildSystem macro
  - [ ] analysis
 - [ ] Applications
  - [ ] Re-write imp tutorial (rnapolii)
  - [ ] Literally every other PMI application
+- [ ] Reorganization
+ - [ ] Create `Restraint` base class
+ - [ ] Move `DegreesOfFreedom` to `IMP.pmi.topology` module
+ - [ ] Remove `macros` and incorporate them into individual modules. `BuildSystem` into `IMP.pmi.topology`, 
