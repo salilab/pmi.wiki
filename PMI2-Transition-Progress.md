@@ -9,6 +9,7 @@ Tasks:
 - [x] Support for `IMP.atom.DENSITIES`
 - [x] Macro to create PMI2 System: `macros.BuildSystem()`
 - [x] PDB and RMF writing
+- [x] Replica exchange
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them
 - [ ] Incorporate coloring system for RMFs
 - [ ] Make restraints compatible with PMI2. 
