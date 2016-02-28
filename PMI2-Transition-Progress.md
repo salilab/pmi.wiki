@@ -16,10 +16,10 @@ Tasks:
  - [x] Crosslinking
  - [X] EM
  - [x] Stereochemistry
-   - [x] Connectivity
-   - [x] Excluded volume
-   - [x] Elastic nets
-   - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
+    - [x] Connectivity
+    - [x] Excluded volume
+    - [x] Elastic nets
+    - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
 - [ ] Support full analysis pipeline with `AnalysisReplicaExchange0`
  - [x] Clustering
  - [ ] Precision/Accuracy
