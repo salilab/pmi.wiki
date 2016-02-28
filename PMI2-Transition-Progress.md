@@ -28,8 +28,7 @@ Tasks:
  - [x] Clustering
  - [ ] Precision/Accuracy
  - [ ] Model densities
- - [ ] XLTable and other plotting
-`ReplicaExchange` into `IMP.pmi.Samplers`, `output` into `IMP.pmi.io`
+ - [ ] XLTable and other plotting tools
 - [ ] Examples
  - [x] multiscale
  - [x] atomistic 
@@ -42,4 +41,7 @@ Tasks:
 - [ ] Reorganization
  - [ ] Create `Restraint` base class
  - [ ] Move `DegreesOfFreedom` to `IMP.pmi.topology` module
- - [ ] Remove `macros` and incorporate them into individual modules. `BuildSystem` into `IMP.pmi.topology`, 
+ - [ ] Remove `macros` and incorporate them into individual modules: 
+   - [ ] `BuildSystem` into `IMP.pmi.topology`
+    - [ ] `ReplicaExchange` into `IMP.pmi.Samplers`
+    - [ ] `output` into `IMP.pmi.io`
