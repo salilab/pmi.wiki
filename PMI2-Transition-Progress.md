@@ -41,7 +41,7 @@ Tasks:
 - [ ] Reorganization
  - [ ] Create `Restraint` base class
  - [ ] Move `DegreesOfFreedom` to `IMP.pmi.topology` module
+ - [ ] Move `output` into `IMP.pmi.io`
  - [ ] Remove `macros` and incorporate them into individual modules: 
    - [ ] `BuildSystem` into `IMP.pmi.topology`
     - [ ] `ReplicaExchange` into `IMP.pmi.Samplers`
-    - [ ] `output` into `IMP.pmi.io`
