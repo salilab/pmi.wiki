@@ -2,6 +2,8 @@
 - [[Getting Started]]
 - [[Developer Guide]]
  - [[Creating a PMI Restraint]]
+- Feature Notes
+ - [[PMI2 Transition Progress]]
 - Meeting Notes
  - [[2016 Feb 9]]
  - [[2016 Jan 5]]
