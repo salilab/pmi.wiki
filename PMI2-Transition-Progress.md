@@ -34,7 +34,7 @@ Tasks:
  - [x] atomistic 
  - [x] crosslink ambiguity
  - [ ] automatic model building with BuildSystem macro
- - [ ] analysis
+ - [ ] analysis: clustering, precision, densities
 - [ ] Applications
  - [ ] Re-write imp tutorial (rnapolii)
  - [ ] Literally every other PMI application
