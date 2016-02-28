@@ -18,6 +18,7 @@ Tasks:
  - [ ] Basic
  - [x] Crosslinking
  - [X] EM
+ - [ ] EM2D
  - [x] Stereochemistry
     - [x] Connectivity
     - [x] Excluded volume
