@@ -1,6 +1,7 @@
 - [[Home]]
 - [[Getting Started]]
-- [[Developer Guide]]
+- Extending PMI
+ - [[Developer Guide]]
  - [[Creating a PMI Restraint]]
 - Feature Notes
  - [[PMI2 Transition Progress]]
