@@ -1,4 +1,4 @@
-- [[PMI Wiki|Home]]
+- [[Home|PMI Wiki]]
 - [[Getting Started]]
 - Extending PMI
  - [[Developer Guide]]
