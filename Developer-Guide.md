@@ -1,4 +1,3 @@
-## PMI Developer's Guide
 This page will serve as the proto-PMI development guide.
 
 ### All classes should refer to internal IMP and PMI objects using the same nomenclature. 
