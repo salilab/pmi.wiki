@@ -34,6 +34,7 @@ Tasks:
  - [x] atomistic 
  - [x] crosslink ambiguity
  - [ ] automatic model building with BuildSystem macro
+ - [ ] EM restraint with Gaussian representation
  - [ ] analysis: clustering, precision, densities
 - [ ] Applications
  - [ ] Re-write imp tutorial (rnapolii)
