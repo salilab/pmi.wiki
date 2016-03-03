@@ -13,7 +13,7 @@ Tasks:
 - [x] PDB and RMF writing
 - [x] Replica exchange
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them
-- [ ] Incorporate coloring system for RMFs
+- [ ] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`)
 - [ ] Make restraints compatible with PMI2. 
  - [ ] Basic
  - [x] Crosslinking
