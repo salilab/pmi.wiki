@@ -10,8 +10,10 @@ Tasks:
 - [ ] Support for ideal helices
 - [ ] Create nuisance movers from xl restraints (`add_nuisances_to_dof()`)
 - [x] Macro to create PMI2 System: `macros.BuildSystem()`
-- [x] PDB and RMF writing
-- [x] Replica exchange
+- [x] Sampling
+ - [x] PDB, PSF, and RMF writing
+ - [x] Replica Exchange Macro (including MC and MD)
+ - [x] Optimize flexible beads (now in DOF)
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them
 - [ ] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`)
 - [ ] Make restraints compatible with PMI2. 
