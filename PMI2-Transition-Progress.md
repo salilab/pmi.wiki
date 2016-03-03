@@ -17,7 +17,7 @@ Tasks:
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them
 - [ ] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`)
 - [ ] Make restraints compatible with PMI2. 
- - [ ] Basic
+ - [x] Basic
  - [x] Crosslinking
  - [X] EM
  - [ ] EM2D
