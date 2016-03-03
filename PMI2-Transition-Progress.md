@@ -26,8 +26,8 @@ Tasks:
     - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
 - [ ] Support full analysis pipeline with `AnalysisReplicaExchange0`
  - [x] Clustering
+ - [x] Model densities
  - [ ] Precision/Accuracy
- - [ ] Model densities
  - [ ] XLTable and other plotting tools
 - [ ] Examples
  - [x] multiscale
