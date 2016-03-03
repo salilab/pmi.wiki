@@ -37,6 +37,7 @@ Tasks:
  - [ ] automatic model building with BuildSystem macro
  - [ ] EM restraint with Gaussian representation
  - [ ] analysis: clustering, precision, densities
+ - [ ] picking molecules/selection. show the many ways this is possible.
 - [ ] Applications
  - [ ] Re-write imp tutorial (rnapolii)
  - [ ] Literally every other PMI application
