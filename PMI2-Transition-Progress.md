@@ -16,6 +16,8 @@ Tasks:
  - [x] Optimize flexible beads (now in DOF)
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them
 - [ ] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`)
+- [ ] Stat file parsing (report avg MC acceptance; plot stuff; ...?)
+- [ ] Convergence test
 - [ ] Make restraints compatible with PMI2. 
  - [x] Basic
  - [x] Crosslinking
