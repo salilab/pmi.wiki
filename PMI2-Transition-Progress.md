@@ -14,7 +14,7 @@ Tasks:
  - [x] PDB, PSF, and RMF writing
  - [x] Replica Exchange Macro (including MC and MD)
  - [x] Optimize flexible beads (now in DOF)
-- [ ] Resume from RMF files - perhaps even setup PMI objects from them
+- [ ] Resume from RMF files - perhaps even setup PMI objects from them (linking RMFs works fine - maybe just need a tool function to do it in 1 line instead of 3?)
 - [x] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`) (now works, but still need it to add to BuildSystem macro and TopologyReader. Can't add column without breaking the tutorial though.)
 - [ ] Stat file parsing (report avg MC acceptance; plot stuff; ...?)
 - [ ] Convergence test
@@ -28,12 +28,12 @@ Tasks:
     - [x] Excluded volume
     - [x] Elastic nets
     - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
-- [ ] Support full analysis pipeline with `AnalysisReplicaExchange0`
+- [x] Support full analysis pipeline with `AnalysisReplicaExchange0`
  - [x] Clustering
  - [x] Model densities
  - [x] Precision/RMSF
- - [ ] accuracy
- - [ ] XLTable and other plotting tools
+ - [x] accuracy
+- [ ] XLTable and other plotting tools
 - [ ] Examples
  - [x] multiscale
  - [x] atomistic 
