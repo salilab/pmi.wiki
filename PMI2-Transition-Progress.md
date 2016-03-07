@@ -7,7 +7,7 @@ Motivation for PMI2:
 Tasks:
 - [x] System setup with `Topology`, `DegreesOfFreedom`
 - [x] Support for `IMP.atom.DENSITIES`
-- [ ] Support for ideal helices
+- [x] Support for ideal helices
 - [ ] Create nuisance movers from xl restraints (`add_nuisances_to_dof()`)
 - [x] Macro to create PMI2 System: `macros.BuildSystem()`
 - [x] Sampling
