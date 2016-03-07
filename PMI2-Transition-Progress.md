@@ -8,7 +8,7 @@ Tasks:
 - [x] System setup with `Topology`, `DegreesOfFreedom`
 - [x] Support for `IMP.atom.DENSITIES`
 - [x] Support for ideal helices
-- [ ] Create nuisance movers from xl restraints (`add_nuisances_to_dof()`)
+- [x] Create nuisance movers from xl restraints (`dof.get_nuisances_from_restraint()`)
 - [x] Macro to create PMI2 System: `macros.BuildSystem()`
 - [x] Sampling
  - [x] PDB, PSF, and RMF writing
