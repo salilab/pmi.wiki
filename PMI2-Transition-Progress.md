@@ -15,7 +15,7 @@ Tasks:
  - [x] Replica Exchange Macro (including MC and MD)
  - [x] Optimize flexible beads (now in DOF)
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them
-- [ ] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`)
+- [x] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`) (now works, but still need it to add to BuildSystem macro and TopologyReader. Can't add column without breaking the tutorial though.)
 - [ ] Stat file parsing (report avg MC acceptance; plot stuff; ...?)
 - [ ] Convergence test
 - [ ] Make restraints compatible with PMI2. 
