@@ -27,7 +27,9 @@ Tasks:
     - [x] Connectivity
     - [x] Excluded volume
     - [x] Elastic nets
-    - [ ] Coarse grain backbone restraints like `ResidueAngleRestraint`
+    - [x] Charmm
+    - [x] Symmetry
+    - [ ] Coarse grain backbone restraints: `ResidueAngleRestraint`,`ResidueBondRestraint`,`ResidueDihedralRestraint`, `PseudoAtomicRestraint`
 - [x] Support full analysis pipeline with `AnalysisReplicaExchange0`
  - [x] Clustering
  - [x] Model densities
