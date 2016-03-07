@@ -16,7 +16,7 @@ Tasks:
  - [x] Optimize flexible beads (now in DOF)
 - [ ] Resume from RMF files - perhaps even setup PMI objects from them (linking RMFs works fine - maybe just need a tool function to do it in 1 line instead of 3?)
 - [x] Incorporate coloring system for RMFs (add `color=?` option to `molecule.add_representation()`) (now works, but still need it to add to BuildSystem macro and TopologyReader. Can't add column without breaking the tutorial though.)
-- [ ] Stat file parsing (report avg MC acceptance; plot stuff; ...?)
+- [x] Stat file parsing (report avg MC acceptance; plot stuff; ...?) (stat files all work great!)
 - [ ] Convergence test
 - [ ] Make restraints compatible with PMI2. 
  - [x] Basic
