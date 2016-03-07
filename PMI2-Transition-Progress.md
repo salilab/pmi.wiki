@@ -31,7 +31,7 @@ Tasks:
 - [ ] Support full analysis pipeline with `AnalysisReplicaExchange0`
  - [x] Clustering
  - [x] Model densities
- - [ ] Precision/Accuracy
+ - [x] Precision/Accuracy
  - [ ] XLTable and other plotting tools
 - [ ] Examples
  - [x] multiscale
