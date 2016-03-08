@@ -40,6 +40,8 @@ Tasks:
  - [x] multiscale
  - [x] atomistic 
  - [x] crosslink ambiguity
+ - [ ] ideal helices
+ - [ ] all-bead models
  - [ ] symmetry (maybe add to ambiguity example)
  - [ ] automatic model building with BuildSystem macro
  - [ ] EM restraint with Gaussian representation
