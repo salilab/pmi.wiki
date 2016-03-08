@@ -40,7 +40,8 @@ Tasks:
  - [x] multiscale
  - [x] atomistic 
  - [x] crosslink ambiguity
- - [ ] ideal helices
+ - [x] ideal helices
+ - [ ] coloring system
  - [ ] all-bead models
  - [ ] symmetry (maybe add to ambiguity example)
  - [ ] automatic model building with BuildSystem macro
