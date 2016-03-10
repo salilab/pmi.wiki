@@ -22,7 +22,7 @@ Tasks:
  - [x] Basic
  - [x] Crosslinking
  - [X] EM
- - [ ] EM2D
+ - [x] EM2D
  - [x] Stereochemistry
     - [x] Connectivity
     - [x] Excluded volume
@@ -41,13 +41,12 @@ Tasks:
  - [x] atomistic 
  - [x] crosslink ambiguity
  - [x] ideal helices
- - [ ] coloring system
- - [ ] all-bead models
- - [ ] symmetry (maybe add to ambiguity example)
+ - [x] coloring system (well, it's in multiscale)
+ - [x] EM restraint with Gaussian representation
+ - [x] picking molecules/selection. show the many ways this is possible.
+ - [x] symmetry
  - [ ] automatic model building with BuildSystem macro
- - [ ] EM restraint with Gaussian representation
  - [ ] analysis: clustering, precision, densities
- - [ ] picking molecules/selection. show the many ways this is possible.
 - [ ] Applications
  - [ ] Re-write imp tutorial (rnapolii)
  - [ ] Literally every other PMI application
