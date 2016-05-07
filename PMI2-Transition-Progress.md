@@ -45,7 +45,7 @@ Tasks:
  - [x] EM restraint with Gaussian representation
  - [x] picking molecules/selection. show the many ways this is possible.
  - [x] symmetry
- - [ ] automatic model building with BuildSystem macro
+ - [x] automatic model building with BuildSystem macro
  - [ ] analysis: clustering, precision, densities
 - [ ] Applications
  - [ ] Re-write imp tutorial (rnapolii)
