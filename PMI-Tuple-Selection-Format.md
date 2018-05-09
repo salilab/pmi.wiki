@@ -1,0 +1,1 @@
+** This will eventually contain a description of how to set up PMI format tuples for selection and use in defining custom localization density ranges **
