@@ -43,7 +43,7 @@ contribute to the total score. The below example demonstrates this.
 
 It is not uncommon for a PMI Restraint to create an `IMP.isd.Nuisance`
 particle (e.g. for sigma in a Gaussian distribution). The value of the nuisance
-must be saved to outputs, and `IMP.pmi.dof.DOF` must be passed the nuisance for
+must be saved to outputs, and `IMP.pmi.dof.DegreesOfFreedom` must be passed the nuisance for
 sampling. All of this functionality may be added to a restraint by also inheriting
 the `IMP.pmi.restraints._RestraintNuisanceMixin`:
 
@@ -91,5 +91,5 @@ Note that `IMP.pmi.restraints._RestraintNuisanceMixin` is listed first in inheri
 this is necessary for proper set-up. In the above example, the total score consists
 of the Gaussian likelihood and Jeffreys prior on the sigma particle, but the Jeffreys
 score will also appear in the outputs, as will the values of the Mu and Sigma particles.
-When the restraint is passed to `IMP.pmi.dof.DOF.get_nuisances_from_restraint`, sigma
+When the restraint is passed to `IMP.pmi.dof.DegreesOfFreedom.get_nuisances_from_restraint`, sigma
 will be sampled, while mu will remain constant.
